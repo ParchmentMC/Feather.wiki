@@ -5,6 +5,9 @@ The contents of this page form the specification before it was imported into the
 
 ---
 
+<details>
+<summary>Specification before import into repository</summary>
+
 A mapping data container (also known as **MDC**, and represented by the `MappingDataContainer` class) is a container of javadocs for packages, classes, fields, methods, and parameters, and parameter names. It contains five inner data classes which are used to represented the stored data for each type listed previously, respectively: `PackageData`, `ClassData`, `FieldData`, `MethodData`, and `ParameterData`.
 
 _This page documents the mapping data container specification as of Feather 0.4.0._
@@ -82,3 +85,5 @@ Unless otherwise specified, all keys must have non-null values and must be prese
   ]
 }
 ```
+
+</details>
